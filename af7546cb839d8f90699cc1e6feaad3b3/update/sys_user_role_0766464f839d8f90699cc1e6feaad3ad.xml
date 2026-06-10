@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>ram</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>7egYDfRcmTF0RKQkkgw9tZGGacMaW47Rqdpg78bC8j4=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2065976_ram_ch_0.ram</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>ram</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 09:59:51</sys_created_on>
+        <sys_id>0766464f839d8f90699cc1e6feaad3ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2065976_ram_ch_0.ram</sys_name>
+        <sys_package display_value="Ram Chandra" source="x_2065976_ram_ch_0">af7546cb839d8f90699cc1e6feaad3b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Ram Chandra">af7546cb839d8f90699cc1e6feaad3b3</sys_scope>
+        <sys_update_name>sys_user_role_0766464f839d8f90699cc1e6feaad3ad</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 09:59:51</sys_updated_on>
+    </sys_user_role>
+</record_update>
